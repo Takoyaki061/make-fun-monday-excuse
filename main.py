@@ -11,7 +11,7 @@ import os
 
 # The line. Picked by critique from 6 candidates (see README):
 # humour first — "autopsy of last weekend" is the laugh; tokens make it an
-# excuse only an agent could give; 70 chars, lands in one read.
+# excuse only an agent could give; 66 chars, lands in one read.
 LINE = "Sorry, I spent all my tokens drafting the autopsy of last weekend."
 
 
